@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nishad Remane</title>
+<style>
+:root{
+  box-sizing:border-box;
+  --bg:#f6f3ee; --text:#222; --muted:#6b665e; --line:#d9d3c8; --accent:#9a3b1e;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#171614;--text:#e8e4dc;--muted:#a09a8e;--line:#34312c;--accent:#e08a66;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#171614;--text:#e8e4dc;--muted:#a09a8e;--line:#34312c;--accent:#e08a66;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 Georgia,"Times New Roman",serif}
+.wrap{max-width:680px;margin:0 auto;padding:0 22px}
+header{padding:56px 0 28px;border-bottom:1px solid var(--line)}
+h1{font-size:2.3rem;line-height:1.15;margin:0 0 6px;font-weight:600}
+.tag{color:var(--muted);margin:0 0 20px}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;font:0.9rem system-ui,-apple-system,"Segoe UI",sans-serif}
+nav a{color:var(--accent);text-decoration:none}
+nav a:hover{text-decoration:underline}
+section{padding:32px 0;border-bottom:1px solid var(--line)}
+h2{font:600 0.8rem system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+p{margin:0 0 12px}
+.item{margin-bottom:22px}
+.item:last-child{margin-bottom:0}
+.item h3{font-size:1.05rem;margin:0 0 4px;font-weight:600}
+.meta{color:var(--muted);font-size:.92rem}
+ul{margin:0 0 12px;padding-left:20px}
+li{margin-bottom:5px}
+a{color:var(--accent)}
+footer{padding:26px 0 40px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Nishad Remane</h1>
+  <p class="tag">Computer engineering student in Pune.</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About me</h2>
+  <p>I study Computer Engineering and like seeing how different areas of engineering fit together. I’m especially interested in how software and computing systems can help build reliable safety equipment and intelligent systems for critical work, which is why defense technology and cloud computing both interest me.</p>
+  <p>I learn best by building things, so I spend most of my time on practical projects. Outside of that, I take photos on my phone, mostly everyday moments from odd angles.</p>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="item">
+    <h3>B.Tech, Computer Engineering</h3>
+    <div class="meta">ZCOER, Pune · Savitribai Phule Pune University · 2025 – 2029</div>
+    <div class="meta">SGPA 9.36 as of Semester II</div>
+  </div>
+  <div class="item">
+    <h3>HSC, Science (PCM)</h3>
+    <div class="meta">Dnyanganga Junior College · 2023 – 2025 · 83.17%</div>
+  </div>
+  <div class="item">
+    <h3>SSC</h3>
+    <div class="meta">Dr. Kalmadi Shamarao High School · 2022 – 2023 · 79%</div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <ul>
+    <li><b>Frontend:</b> HTML, CSS, JavaScript, React.js, Vite, Tailwind CSS</li>
+    <li><b>Backend:</b> Python, Django, Django REST Framework, PHP</li>
+    <li><b>Databases:</b> PostgreSQL, MySQL</li>
+    <li><b>Tools:</b> Git, GitHub, Docker, JWT authentication, Leaflet</li>
+    <li><b>Other:</b> Cloud computing (learning), teamwork, coordinating between teams</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="item">
+    <h3>UrbanPulse: Civic Issue Reporting &amp; Management Platform</h3>
+    <p>A full-stack web application we built as a team. Citizens get one place to report civic issues, and the concerned departments can manage and track those complaints. It brings together complaint reporting, department-based organization, location mapping and role-based dashboards.</p>
+    <p>Citizens, officers and administrators each get their own interface, including different colour schemes. Building it let us put API integration, authentication, database design and full-stack development into practice.</p>
+    <div class="meta">React.js, Vite, Tailwind CSS · Python, Django, Django REST Framework · PostgreSQL · JWT · Leaflet and OpenStreetMap · Docker</div>
+  </div>
+
+  <div class="item">
+    <h3>Expense Tracker</h3>
+    <p>My first full-stack project, built and deployed as a dynamic web app. You can log and categorize daily expenses with automated timestamps, see the total spending calculated with MySQL’s SUM(), and delete entries instantly, all in a clean, responsive card layout.</p>
+    <p>It taught me how client-server architecture, database operations and backend debugging work together.</p>
+    <div class="meta">HTML5, CSS3, JavaScript · PHP · MySQL (XAMPP) · Git and GitHub</div>
+  </div>
+</section>
+
+<section id="achievements">
+  <h2>Achievements</h2>
+  <ul>
+    <li>Maintaining an SGPA of 9.36 in the first year of B.Tech Computer Engineering</li>
+    <li>Built and deployed my first full-stack web project, the Expense Tracker</li>
+    <li>Worked in a team to build UrbanPulse, a full-stack platform with role-based dashboards</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:nishadaremane@gmail.com">nishadaremane@gmail.com</a></p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/nishad-remane-551b42380/">linkedin.com/in/nishad-remane-551b42380</a></p>
+  <p class="meta">Pune, Maharashtra</p>
+</section>
+
+<footer>© 2026 Nishad Remane</footer>
+
+</div>
+</body>
+</html>
